@@ -6,9 +6,20 @@ document.documentElement.dataset.theme = savedTheme || preferredTheme;
 // Mobile menu toggle
 const button = document.querySelector('#menu-button');
 const menu = document.querySelector('#mobile-menu');
+const setMenuOpen = (isOpen) => {
+  if (!menu || !button) return;
+  menu.classList.toggle('hidden', !isOpen);
+  button.setAttribute('aria-expanded', String(isOpen));
+};
 button?.addEventListener('click', () => {
-  menu?.classList.toggle('hidden');
-  button.setAttribute('aria-expanded', String(!menu?.classList.contains('hidden')));
+  setMenuOpen(Boolean(menu?.classList.contains('hidden')));
+});
+menu?.querySelectorAll('a').forEach((link) => {
+  link.addEventListener('click', () => setMenuOpen(false));
+});
+document.addEventListener('click', (event) => {
+  if (!menu || menu.classList.contains('hidden')) return;
+  if (!event.target.closest('.sidebar')) setMenuOpen(false);
 });
 
 // Sidebar navigation link check
@@ -238,6 +249,11 @@ window.cyclePolaroid = function() {
 
 let openCertIdx = 0;
 
+const setCertOpenLink = (certSrc) => {
+  const openLink = document.getElementById('cert-lightbox-open');
+  if (openLink) openLink.href = certSrc.split('#')[0];
+};
+
 window.openCertModal = function(idx) {
   openCertIdx = idx;
   const cert  = CERTS[idx];
@@ -247,6 +263,7 @@ window.openCertModal = function(idx) {
   if (!lb || !frame) return;
   frame.src = cert.src;
   frame.title = cert.label;
+  setCertOpenLink(cert.src);
   if (title) title.textContent = cert.label;
   lb.classList.add('is-open');
   lb.setAttribute('aria-hidden', 'false');
@@ -290,6 +307,7 @@ window.navigateCert = function(direction) {
       frame.src = cert.src;
       frame.title = cert.label;
     }
+    setCertOpenLink(cert.src);
     openCertIdx = nextIdx;
     if (inner) inner.classList.add(inClass);
 

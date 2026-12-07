@@ -497,6 +497,7 @@ body, html[data-theme="dark"] body {
   color: var(--theme-text-primary);
   font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   min-height: 100vh;
+  overflow-x: clip;
 }
 
 body::before, body::after, .theme-toggle, .language-cloud, .cursor-dot-field, .active-viewers {
@@ -627,6 +628,7 @@ html[data-theme="dark"] .sidebar-nav a.active {
 .app-main {
   min-height: calc(100vh - 74px);
   padding-top: 74px;
+  overflow-x: clip;
 }
 
 .site-width {
@@ -1424,6 +1426,31 @@ iframe.pillar-img {
   transition: opacity 0.18s ease, transform 0.18s ease;
   will-change: opacity, transform;
 }
+.cert-lightbox-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+.cert-lightbox-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.42rem 0.85rem;
+  border: 1px solid #d4d4d8;
+  border-radius: 9999px;
+  background: #f4f4f5;
+  color: #18181b;
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+.cert-lightbox-open:hover {
+  background: #e4e4e7;
+  border-color: #a1a1aa;
+}
 .cert-lightbox-close {
   width: 36px;
   height: 36px;
@@ -1591,7 +1618,7 @@ iframe.pillar-img {
 @media (max-width: 767px) {
   .sidebar {
     height: 66px;
-    padding: 0 20px;
+    padding: 0 18px;
   }
   .sidebar-nav, .sidebar-nav.hidden {
     position: absolute;
@@ -1601,22 +1628,66 @@ iframe.pillar-img {
     display: none;
     flex-direction: column;
     align-items: stretch;
-    gap: 0.5rem;
+    gap: 0.35rem;
     background: var(--theme-bg-page);
     border-bottom: 1px solid var(--theme-border);
-    padding: 1.2rem 24px;
+    padding: 1rem 18px 1.25rem;
+    box-shadow: 0 18px 40px rgba(88, 60, 76, 0.14);
+    max-height: calc(100dvh - 66px);
+    overflow-y: auto;
   }
   .sidebar-nav:not(.hidden) { display: flex; }
+  .sidebar-nav a,
+  .sidebar-dropdown summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 44px;
+    padding: 0.6rem 0.85rem;
+  }
+  .sidebar-dropdown { width: 100%; }
+  .sidebar-submenu {
+    position: static;
+    min-width: 0;
+    margin: 0.25rem 0 0.35rem 0.75rem;
+    padding: 0 0 0 0.75rem;
+    border: 0;
+    border-left: 2px solid var(--theme-border);
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+  .sidebar-submenu a {
+    min-height: 40px;
+    padding: 0.45rem 0.75rem;
+  }
   .app-main { padding-top: 66px; }
-  .site-width { width: calc(100% - 36px); }
-  .editorial-greeting { font-size: clamp(3.5rem, 16vw, 6rem); text-align: left; }
-  .landing-profile { padding-block: 2rem; }
+  .site-width { width: calc(100% - 32px); }
+  .py-10 { padding-top: 1.5rem; padding-bottom: 1.75rem; }
+  .py-16 { padding-top: 2.25rem; padding-bottom: 2.5rem; }
+  .py-20 { padding-top: 2rem; padding-bottom: 2.5rem; }
+  header.border-b h1.text-5xl {
+    font-size: clamp(1.85rem, 7.5vw, 2.5rem);
+    line-height: 1.15;
+  }
+  .editorial-greeting { font-size: clamp(3.25rem, 16vw, 5.5rem); text-align: left; }
+  .landing-profile {
+    width: calc(100% - 32px);
+    min-height: auto;
+    gap: 1.75rem;
+    padding: 1.5rem 0 2.5rem;
+  }
   .profile-portrait {
-    width: min(260px, 78vw);
+    width: min(260px, 76vw);
     margin-inline: auto;
   }
+  .profile-photo-wrapper { max-width: 260px; }
+  .photo-backing-mauve { transform: rotate(4deg) translate(8px, 6px) scale(0.98); }
+  .photo-backing-peach { transform: rotate(-3.5deg) translate(-6px, 8px) scale(0.97); }
   .profile-intro {
     margin-left: 0;
+    padding: 0 0 1rem;
     text-align: left;
   }
   .profile-intro > p:not(.label) {
@@ -1628,6 +1699,101 @@ iframe.pillar-img {
     justify-content: flex-start;
     flex-direction: row;
     flex-wrap: wrap;
+    margin-top: 1.4rem;
+    padding-top: 1rem;
+  }
+  .achievements-theme-showcase {
+    padding-top: 1.75rem;
+    padding-bottom: 3rem;
+  }
+  .theme-album-header { gap: 2rem; }
+  .theme-album-title { font-size: clamp(2rem, 8.5vw, 2.75rem); }
+  .theme-pillars-grid { gap: 1.35rem; }
+  .theme-pillar { padding: 1.5rem 1.25rem; border-radius: 18px; }
+  .pillar-polaroid-wrap { height: 200px; margin-bottom: 1rem; }
+  .pillar-number { font-size: 2rem; }
+  .pillar-title { font-size: 1.1rem; }
+  .reflections-grid { gap: 1.15rem; }
+  .refl-card { border-radius: 16px; }
+  .refl-card-body { padding: 1.25rem 1.15rem 1.2rem; }
+  .refl-title { font-size: 1.12rem; margin-bottom: 0.65rem; }
+  .refl-preview { font-size: 0.88rem; line-height: 1.6; }
+  .refl-card-footer {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+  }
+  .refl-course { max-width: 100%; flex: 1 1 180px; }
+  .paper-shell {
+    margin-inline: 0;
+    padding: 8px;
+    border-radius: 12px;
+    overflow: visible;
+  }
+  .paper,
+  .paper.reflection,
+  .paper.application-letter {
+    width: 100%;
+    min-height: 0;
+    padding: 22px 18px;
+    font-size: 1rem;
+    line-height: 1.6;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.1);
+  }
+  .reflection-document-header h1 {
+    font-size: 1.35rem !important;
+    line-height: 1.3 !important;
+    margin-bottom: 1rem;
+  }
+  .reflection-body p,
+  .letter-body p {
+    font-size: 0.98rem;
+    line-height: 1.65;
+    text-align: left;
+    margin-bottom: 1rem;
+  }
+  .paper.application-letter p {
+    font-size: 0.98rem;
+    line-height: 1.55;
+  }
+  .letter-signer-title { margin-left: 1.25rem; }
+  .imported-pdf-shell {
+    margin-inline: 0;
+    border-radius: 12px;
+    padding: 10px;
+  }
+  .imported-pdf-shell iframe {
+    height: min(65dvh, 520px);
+    min-height: 300px;
+  }
+  .cert-lightbox { padding: 3.4rem 0.65rem 0.75rem; }
+  .cert-lightbox-back {
+    top: 10px;
+    left: 10px;
+    font-size: 0.78rem;
+    padding: 0.4rem 0.85rem;
+  }
+  .cert-lightbox-card {
+    width: 100%;
+    height: calc(100dvh - 132px);
+    min-height: 260px;
+    border-radius: 10px;
+  }
+  .cert-lightbox-header { padding: 0.65rem 0.9rem; gap: 0.5rem; }
+  .cert-lightbox-title { font-size: 0.86rem; }
+  .cert-lightbox-open { padding: 0.35rem 0.7rem; font-size: 0.74rem; }
+  .cert-lightbox-nav { margin-top: 0.7rem; }
+}
+@media (max-width: 480px) {
+  .refl-btn {
+    width: 100%;
+    justify-content: center;
+    min-height: 42px;
+  }
+  .pillar-action-pill {
+    width: 100%;
+    text-align: center;
   }
 }
 
