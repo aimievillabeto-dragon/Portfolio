@@ -119,6 +119,17 @@ return [
             'As a BSIT student, I believe these learnings will be helpful in my future career, especially in software development, research, and problem-solving. Knowing how to write effective prompts can help me understand technical concepts, generate ideas, and become more productive when working on projects. This course also taught me not to rely entirely on AI-generated answers but to evaluate and verify the information before using it. Moving forward, I am committed to improving my prompting skills, exploring different AI tools, and applying what I learned responsibly in my studies and future work as an IT professional.'
         ]
     ]],
+    ['id'=>'reflection-10','type'=>'reflection','slug'=>'it-customer-support-basics','title'=>'IT Customer Support Basics','sort_order'=>0,'is_published'=>1,'data'=>[
+        'title'=>'IT Customer Support Basics',
+        'slug'=>'it-customer-support-basics',
+        'date'=>'2026-10-31',
+        'course'=>'Bachelor of Science in Information Technology',
+        'instructor'=>'IT Department',
+        'paragraphs'=>[
+            'Taking the IT Customer Support Basics course helped me understand the importance of providing technical assistance and good customer service in the IT industry. I learned about the basic functions of a help desk, proper communication when assisting users, and the importance of documenting customer concerns and their corresponding solutions. I also gained knowledge about troubleshooting common technical problems, using remote access tools, and finding appropriate solutions to help users resolve their issues. One thing I realized is that working in IT support does not only require technical knowledge but also patience, good communication, and problem-solving skills.',
+            'As a BSIT student, I believe these learnings will be valuable in my future career, especially if I work as an IT support specialist or help desk technician. This course taught me that being an IT professional means not only fixing technical problems but also understanding users\' concerns and helping them in the best possible way. Moving forward, I am committed to improving my technical and communication skills, gaining more troubleshooting experience, and becoming more confident in assisting others with their technology-related problems.'
+        ]
+    ]],
     ['id'=>'application-letter','type'=>'application_letter','slug'=>'application-letter','title'=>'Application Letter','sort_order'=>0,'is_published'=>1,'data'=>[
         'title'=>'Application Letter',
         'slug'=>'application-letter',
