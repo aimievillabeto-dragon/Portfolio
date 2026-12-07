@@ -130,6 +130,17 @@ return [
             'As a BSIT student, I believe these learnings will be valuable in my future career, especially if I work as an IT support specialist or help desk technician. This course taught me that being an IT professional means not only fixing technical problems but also understanding users\' concerns and helping them in the best possible way. Moving forward, I am committed to improving my technical and communication skills, gaining more troubleshooting experience, and becoming more confident in assisting others with their technology-related problems.'
         ]
     ]],
+    ['id'=>'reflection-11','type'=>'reflection','slug'=>'computer-hardware-basics','title'=>'Computer Hardware Basics','sort_order'=>0,'is_published'=>1,'data'=>[
+        'title'=>'Computer Hardware Basics',
+        'slug'=>'computer-hardware-basics',
+        'date'=>'2026-10-31',
+        'course'=>'Bachelor of Science in Information Technology',
+        'instructor'=>'IT Department',
+        'paragraphs'=>[
+            'Taking the Computer Hardware Basics course helped me gain a deeper understanding of computer components, their functions, and how they work together to make a computer operate properly. I learned about the different parts of desktop computers, laptops, and other mobile devices. I also gained knowledge about installing, removing, and upgrading computer components, performing preventive maintenance, and following proper safety procedures when handling hardware. One thing I discovered is that understanding each component\'s function is important when diagnosing hardware problems and determining the appropriate solutions.',
+            'As a BSIT student, I believe the knowledge I gained from this course will be useful in my future career, particularly in IT support, computer maintenance, and troubleshooting. It helped me realize that having a strong foundation in computer hardware is important because technical problems can affect the overall performance of a system. Moving forward, I am committed to improving my hardware knowledge, gaining more hands-on experience, and applying these skills when repairing, maintaining, or upgrading computers.'
+        ]
+    ]],
     ['id'=>'application-letter','type'=>'application_letter','slug'=>'application-letter','title'=>'Application Letter','sort_order'=>0,'is_published'=>1,'data'=>[
         'title'=>'Application Letter',
         'slug'=>'application-letter',
