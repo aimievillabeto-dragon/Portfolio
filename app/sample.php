@@ -75,6 +75,17 @@ return [
             'As a BSIT student, I believe these learnings are valuable to my future career, especially in software development and other IT-related fields. AI can help me become more productive, improve my skills, and develop better solutions. After taking this course, I am committed to continuously learning about AI, exploring different AI tools, and using them responsibly without depending on them completely.'
         ]
     ]],
+    ['id'=>'reflection-6','type'=>'reflection','slug'=>'introduction-to-cybersecurity','title'=>'Introduction to Cybersecurity','sort_order'=>0,'is_published'=>1,'data'=>[
+        'title'=>'Introduction to Cybersecurity',
+        'slug'=>'introduction-to-cybersecurity',
+        'date'=>'2026-09-12',
+        'course'=>'Bachelor of Science in Information Technology',
+        'instructor'=>'IT Department',
+        'paragraphs'=>[
+            'Taking the Introduction to Cybersecurity course helped me understand the importance of protecting personal information, devices, and networks from cyber threats. One of my biggest learnings was recognizing common cyberattacks, understanding security vulnerabilities, and practicing safe online activities. I also discovered how attackers use different methods to access private information and how proper security practices can help prevent these threats.',
+            'As a BSIT student, I believe this knowledge is important for my future career, especially in system development, networking, and cybersecurity. It taught me that developing a system is not only about making it functional but also ensuring that users\' information and data are protected. After completing this course, I am committed to improving my cybersecurity knowledge, practicing safe online habits, and applying security measures in the systems and projects I develop in the future.'
+        ]
+    ]],
     ['id'=>'application-letter','type'=>'application_letter','slug'=>'application-letter','title'=>'Application Letter','sort_order'=>0,'is_published'=>1,'data'=>[
         'title'=>'Application Letter',
         'slug'=>'application-letter',
