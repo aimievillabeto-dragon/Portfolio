@@ -152,6 +152,17 @@ return [
             'As a BSIT student, I believe the knowledge I gained from this course will be useful in my future career, especially in software development, automation, and other programming-related fields. Learning Python gives me another programming skill that I can apply when developing systems and solving real-world problems. Moving forward, I am committed to practicing my coding skills, exploring more advanced Python concepts, and developing programs that will help me gain more experience and become a better IT professional.'
         ]
     ]],
+    ['id'=>'reflection-13','type'=>'reflection','slug'=>'html-essentials','title'=>'HTML Essentials','sort_order'=>0,'is_published'=>1,'data'=>[
+        'title'=>'HTML Essentials',
+        'slug'=>'html-essentials',
+        'date'=>'2026-11-01',
+        'course'=>'Bachelor of Science in Information Technology',
+        'instructor'=>'IT Department',
+        'paragraphs'=>[
+            'Taking the HTML Essentials course from Cisco Networking Academy helped me strengthen my understanding of web development and how websites are structured. I learned how to create HTML documents, use different tags and elements, format text, organize information using lists and tables, and add images, hyperlinks, and multimedia content to web pages. I also gained knowledge about creating forms, using semantic HTML, and making web pages more accessible to different users. One important thing I discovered is that HTML is not just about displaying content but also about organizing it properly to create well-structured and user-friendly websites.',
+            'As a BSIT student, I believe the knowledge I gained from this course is valuable, especially in improving my web development skills. Since I am interested in developing websites and systems, understanding HTML gives me a strong foundation for creating web pages and building more functional applications. It also helped me understand how HTML works together with CSS and JavaScript in developing websites. Moving forward, I am committed to practicing my coding skills, exploring more web development technologies, and applying what I learned in my future projects and career as an IT professional.'
+        ]
+    ]],
     ['id'=>'application-letter','type'=>'application_letter','slug'=>'application-letter','title'=>'Application Letter','sort_order'=>0,'is_published'=>1,'data'=>[
         'title'=>'Application Letter',
         'slug'=>'application-letter',
