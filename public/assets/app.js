@@ -179,6 +179,13 @@ const CERTS = [
   { src: '/assets/achievements/ai-power-user.pdf#navpanes=1', label: 'AI Power User Launchpad' },
   { src: '/assets/achievements/soft-skills-seminar.pdf#navpanes=1', label: 'Soft Skills Seminar' },
   { src: '/assets/achievements/cloud-computing-microsoft.pdf#navpanes=1', label: 'Building Your IT Career: Opportunities in Cloud Computing and Microsoft Technologies' },
+  { src: '/assets/achievements/hardware-and-upgrade-support.pdf#navpanes=1', label: 'Hardware and Upgrade Support' },
+  { src: '/assets/achievements/prompt-like-an-engineer.pdf#navpanes=1', label: 'Prompt Like an Engineer' },
+  { src: '/assets/achievements/digital-awareness.pdf#navpanes=1', label: 'Digital Awareness' },
+  { src: '/assets/achievements/it-customer-support-basics.pdf#navpanes=1', label: 'IT Customer Support Basics' },
+  { src: '/assets/achievements/computer-hardware-basics.pdf#navpanes=1', label: 'Computer Hardware Basics' },
+  { src: '/assets/achievements/python-essentials-1.pdf#navpanes=1', label: 'Python Essentials 1' },
+  { src: '/assets/achievements/html-essentials.pdf#navpanes=1', label: 'HTML Essentials' },
   { src: '/assets/profile-photo.webp',                        label: 'Aimie Villabeto · BSIT Student Developer' }
 ];
 let currentCert = 0;

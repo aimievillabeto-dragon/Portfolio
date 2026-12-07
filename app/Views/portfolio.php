@@ -118,6 +118,125 @@ $profileSocials=array_filter([
         </div>
       </article>
 
+      <!-- Column 06 (Rich Mauve Rose) -->
+      <article class="theme-pillar theme-pillar-mauve" onclick="openCertModal(5)">
+        <div class="pillar-polaroid-wrap">
+          <div class="pillar-polaroid pillar-polaroid-tilted-right">
+            <iframe src="/assets/achievements/hardware-and-upgrade-support.pdf#toolbar=0&navpanes=0&scrollbar=0&view=Fit" class="pillar-img" style="pointer-events:none; border:none; overflow:hidden;" scrolling="no" loading="lazy"></iframe>
+            <div class="pillar-polaroid-label">Hardware Support</div>
+          </div>
+        </div>
+        <div class="pillar-body">
+          <span class="pillar-number">06.</span>
+          <h3 class="pillar-title">Hardware and Upgrade Support</h3>
+          <p class="pillar-meta">October 31, 2026 · Cisco Networking Academy</p>
+          <p class="pillar-desc">Successfully completed the Hardware and Upgrade Support course offered by Networking Academy through the Cisco Networking Academy program.</p>
+          <button type="button" class="pillar-action-pill" onclick="event.stopPropagation();openCertModal(5)">View Certificate ↗</button>
+        </div>
+      </article>
+
+      <!-- Column 07 (Warm Terracotta Peach) -->
+      <article class="theme-pillar theme-pillar-peach" onclick="openCertModal(6)">
+        <div class="pillar-polaroid-wrap">
+          <div class="pillar-polaroid pillar-polaroid-tilted-left">
+            <iframe src="/assets/achievements/prompt-like-an-engineer.pdf#toolbar=0&navpanes=0&scrollbar=0&view=Fit" class="pillar-img" style="pointer-events:none; border:none; overflow:hidden;" scrolling="no" loading="lazy"></iframe>
+            <div class="pillar-polaroid-label">Prompt Engineering</div>
+          </div>
+        </div>
+        <div class="pillar-body">
+          <span class="pillar-number">07.</span>
+          <h3 class="pillar-title">Prompt Like an Engineer</h3>
+          <p class="pillar-meta">October 31, 2026 · Cisco Networking Academy</p>
+          <p class="pillar-desc">Successfully completed the Prompt Like an Engineer course offered by Networking Academy through the Cisco Networking Academy program.</p>
+          <button type="button" class="pillar-action-pill" onclick="event.stopPropagation();openCertModal(6)">View Certificate ↗</button>
+        </div>
+      </article>
+
+      <!-- Column 08 (Ivory White / Cream) -->
+      <article class="theme-pillar theme-pillar-cream" onclick="openCertModal(7)">
+        <div class="pillar-polaroid-wrap">
+          <div class="pillar-polaroid pillar-polaroid-tilted-right">
+            <iframe src="/assets/achievements/digital-awareness.pdf#toolbar=0&navpanes=0&scrollbar=0&view=Fit" class="pillar-img" style="pointer-events:none; border:none; overflow:hidden;" scrolling="no" loading="lazy"></iframe>
+            <div class="pillar-polaroid-label">Digital Awareness</div>
+          </div>
+        </div>
+        <div class="pillar-body">
+          <span class="pillar-number">08.</span>
+          <h3 class="pillar-title">Digital Awareness</h3>
+          <p class="pillar-meta">October 31, 2026 · Cisco Networking Academy</p>
+          <p class="pillar-desc">Successfully completed the Digital Awareness course offered by Networking Academy through the Cisco Networking Academy program.</p>
+          <button type="button" class="pillar-action-pill" onclick="event.stopPropagation();openCertModal(7)">View Certificate ↗</button>
+        </div>
+      </article>
+
+      <!-- Column 09 (Rich Mauve Rose) -->
+      <article class="theme-pillar theme-pillar-mauve" onclick="openCertModal(8)">
+        <div class="pillar-polaroid-wrap">
+          <div class="pillar-polaroid pillar-polaroid-tilted-left">
+            <iframe src="/assets/achievements/it-customer-support-basics.pdf#toolbar=0&navpanes=0&scrollbar=0&view=Fit" class="pillar-img" style="pointer-events:none; border:none; overflow:hidden;" scrolling="no" loading="lazy"></iframe>
+            <div class="pillar-polaroid-label">Customer Support</div>
+          </div>
+        </div>
+        <div class="pillar-body">
+          <span class="pillar-number">09.</span>
+          <h3 class="pillar-title">IT Customer Support Basics</h3>
+          <p class="pillar-meta">October 31, 2026 · Cisco Networking Academy</p>
+          <p class="pillar-desc">Successfully completed the IT Customer Support Basics course offered by Networking Academy through the Cisco Networking Academy program.</p>
+          <button type="button" class="pillar-action-pill" onclick="event.stopPropagation();openCertModal(8)">View Certificate ↗</button>
+        </div>
+      </article>
+
+      <!-- Column 10 (Warm Terracotta Peach) -->
+      <article class="theme-pillar theme-pillar-peach" onclick="openCertModal(9)">
+        <div class="pillar-polaroid-wrap">
+          <div class="pillar-polaroid pillar-polaroid-tilted-right">
+            <iframe src="/assets/achievements/computer-hardware-basics.pdf#toolbar=0&navpanes=0&scrollbar=0&view=Fit" class="pillar-img" style="pointer-events:none; border:none; overflow:hidden;" scrolling="no" loading="lazy"></iframe>
+            <div class="pillar-polaroid-label">Hardware Basics</div>
+          </div>
+        </div>
+        <div class="pillar-body">
+          <span class="pillar-number">10.</span>
+          <h3 class="pillar-title">Computer Hardware Basics</h3>
+          <p class="pillar-meta">October 31, 2026 · Cisco Networking Academy</p>
+          <p class="pillar-desc">Successfully completed the Computer Hardware Basics course offered by Networking Academy through the Cisco Networking Academy program.</p>
+          <button type="button" class="pillar-action-pill" onclick="event.stopPropagation();openCertModal(9)">View Certificate ↗</button>
+        </div>
+      </article>
+
+      <!-- Column 11 (Ivory White / Cream) -->
+      <article class="theme-pillar theme-pillar-cream" onclick="openCertModal(10)">
+        <div class="pillar-polaroid-wrap">
+          <div class="pillar-polaroid pillar-polaroid-tilted-left">
+            <iframe src="/assets/achievements/python-essentials-1.pdf#toolbar=0&navpanes=0&scrollbar=0&view=Fit" class="pillar-img" style="pointer-events:none; border:none; overflow:hidden;" scrolling="no" loading="lazy"></iframe>
+            <div class="pillar-polaroid-label">Python Essentials</div>
+          </div>
+        </div>
+        <div class="pillar-body">
+          <span class="pillar-number">11.</span>
+          <h3 class="pillar-title">Python Essentials 1</h3>
+          <p class="pillar-meta">November 1, 2026 · Cisco Networking Academy</p>
+          <p class="pillar-desc">Successfully completed the Python Essentials 1 course offered by Networking Academy through the Cisco Networking Academy program.</p>
+          <button type="button" class="pillar-action-pill" onclick="event.stopPropagation();openCertModal(10)">View Certificate ↗</button>
+        </div>
+      </article>
+
+      <!-- Column 12 (Rich Mauve Rose) -->
+      <article class="theme-pillar theme-pillar-mauve" onclick="openCertModal(11)">
+        <div class="pillar-polaroid-wrap">
+          <div class="pillar-polaroid pillar-polaroid-tilted-right">
+            <iframe src="/assets/achievements/html-essentials.pdf#toolbar=0&navpanes=0&scrollbar=0&view=Fit" class="pillar-img" style="pointer-events:none; border:none; overflow:hidden;" scrolling="no" loading="lazy"></iframe>
+            <div class="pillar-polaroid-label">HTML Essentials</div>
+          </div>
+        </div>
+        <div class="pillar-body">
+          <span class="pillar-number">12.</span>
+          <h3 class="pillar-title">HTML Essentials</h3>
+          <p class="pillar-meta">November 1, 2026 · Cisco Networking Academy</p>
+          <p class="pillar-desc">Successfully completed the HTML Essentials course offered by Networking Academy through the Cisco Networking Academy program.</p>
+          <button type="button" class="pillar-action-pill" onclick="event.stopPropagation();openCertModal(11)">View Certificate ↗</button>
+        </div>
+      </article>
+
     </div>
   </div>
 </section>
@@ -280,7 +399,7 @@ $profileSocials=array_filter([
     <button class="cert-lightbox-nav-btn" id="cert-lightbox-next" onclick="event.stopPropagation();navigateCert(1)" aria-label="Next certificate">&#8250;</button>
   </div>
 </div>
-<script src="/assets/app.js?v=2" defer></script></body></html>
+<script src="/assets/app.js?v=4" defer></script></body></html>
 <?php
 function page_head(string $label,string $title,string $description):void{echo '<header class="border-b border-neutral-200"><div class="site-width py-16"><p class="label">'.e($label).'</p><h1 class="mt-4 text-5xl font-semibold tracking-[-.04em]">'.e($title).'</h1><p class="mt-5 max-w-3xl text-lg text-neutral-600">'.e($description).'</p></div></header>';}
 function doc_section(string $title,string $html):void{echo '<section class="doc-section"><h2>'.e($title).'</h2>'.$html.'</section>';}
