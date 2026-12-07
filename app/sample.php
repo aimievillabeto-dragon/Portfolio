@@ -108,6 +108,17 @@ return [
             'As a BSIT student, I believe the knowledge I gained from this course will be useful in my future career, especially in IT support, computer maintenance, and troubleshooting. It reminded me that having technical knowledge is important in identifying and solving computer-related problems. After completing this course, I am motivated to improve my hardware skills, gain more hands-on experience, and apply what I have learned in future activities and real-world IT situations.'
         ]
     ]],
+    ['id'=>'reflection-9','type'=>'reflection','slug'=>'prompt-like-an-engineer','title'=>'Prompt Like an Engineer','sort_order'=>0,'is_published'=>1,'data'=>[
+        'title'=>'Prompt Like an Engineer',
+        'slug'=>'prompt-like-an-engineer',
+        'date'=>'2026-10-31',
+        'course'=>'Bachelor of Science in Information Technology',
+        'instructor'=>'IT Department',
+        'paragraphs'=>[
+            'Taking the Prompt Like an Engineer course helped me understand how to communicate effectively with AI tools to get more accurate, relevant, and useful responses. I learned that creating a good prompt requires clear instructions, proper context, and specific details about the expected output. I also discovered that improving a prompt through repeated testing and refinement can lead to better results. This made me realize that using AI is not just about asking questions but also about knowing how to guide it to provide the information we need.',
+            'As a BSIT student, I believe these learnings will be helpful in my future career, especially in software development, research, and problem-solving. Knowing how to write effective prompts can help me understand technical concepts, generate ideas, and become more productive when working on projects. This course also taught me not to rely entirely on AI-generated answers but to evaluate and verify the information before using it. Moving forward, I am committed to improving my prompting skills, exploring different AI tools, and applying what I learned responsibly in my studies and future work as an IT professional.'
+        ]
+    ]],
     ['id'=>'application-letter','type'=>'application_letter','slug'=>'application-letter','title'=>'Application Letter','sort_order'=>0,'is_published'=>1,'data'=>[
         'title'=>'Application Letter',
         'slug'=>'application-letter',
