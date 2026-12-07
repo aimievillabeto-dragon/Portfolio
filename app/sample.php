@@ -141,6 +141,17 @@ return [
             'As a BSIT student, I believe the knowledge I gained from this course will be useful in my future career, particularly in IT support, computer maintenance, and troubleshooting. It helped me realize that having a strong foundation in computer hardware is important because technical problems can affect the overall performance of a system. Moving forward, I am committed to improving my hardware knowledge, gaining more hands-on experience, and applying these skills when repairing, maintaining, or upgrading computers.'
         ]
     ]],
+    ['id'=>'reflection-12','type'=>'reflection','slug'=>'python-essentials-1','title'=>'Python Essentials 1','sort_order'=>0,'is_published'=>1,'data'=>[
+        'title'=>'Python Essentials 1',
+        'slug'=>'python-essentials-1',
+        'date'=>'2026-11-01',
+        'course'=>'Bachelor of Science in Information Technology',
+        'instructor'=>'IT Department',
+        'paragraphs'=>[
+            'Taking the Python Essentials 1 course helped me develop a better understanding of programming and the fundamentals of Python. I learned how to write and execute basic Python programs, use variables and data types, perform operations, and work with conditional statements and loops. I also gained knowledge about lists, functions, dictionaries, and handling errors in a program. One important thing I discovered is how Python\'s simple and readable syntax makes it easier to develop programs and solve problems through coding. The course also helped me improve my logical and analytical thinking by applying programming concepts to different exercises and activities.',
+            'As a BSIT student, I believe the knowledge I gained from this course will be useful in my future career, especially in software development, automation, and other programming-related fields. Learning Python gives me another programming skill that I can apply when developing systems and solving real-world problems. Moving forward, I am committed to practicing my coding skills, exploring more advanced Python concepts, and developing programs that will help me gain more experience and become a better IT professional.'
+        ]
+    ]],
     ['id'=>'application-letter','type'=>'application_letter','slug'=>'application-letter','title'=>'Application Letter','sort_order'=>0,'is_published'=>1,'data'=>[
         'title'=>'Application Letter',
         'slug'=>'application-letter',
