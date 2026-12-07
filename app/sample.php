@@ -97,6 +97,17 @@ return [
             'As a BSIT student, I believe these learnings are important because technology is part of almost every aspect of the IT industry. Having proper digital skills will help me become more efficient in handling technical tasks, communicating online, and managing information. After completing this course, I am committed to continuously improving my digital skills, protecting my personal information, and using technology wisely and responsibly.'
         ]
     ]],
+    ['id'=>'reflection-8','type'=>'reflection','slug'=>'hardware-and-upgrade-support','title'=>'Hardware and Upgrade Support','sort_order'=>0,'is_published'=>1,'data'=>[
+        'title'=>'Hardware and Upgrade Support',
+        'slug'=>'hardware-and-upgrade-support',
+        'date'=>'2026-10-31',
+        'course'=>'Bachelor of Science in Information Technology',
+        'instructor'=>'IT Department',
+        'paragraphs'=>[
+            'Taking the Hardware and Upgrade Support course helped me gain a better understanding of computer hardware, its different components, and their functions. I learned how to identify common hardware problems, perform basic troubleshooting, and understand the proper procedures for maintaining and upgrading computer components. I also discovered the importance of checking hardware compatibility before installing or replacing components to ensure that the computer works properly.',
+            'As a BSIT student, I believe the knowledge I gained from this course will be useful in my future career, especially in IT support, computer maintenance, and troubleshooting. It reminded me that having technical knowledge is important in identifying and solving computer-related problems. After completing this course, I am motivated to improve my hardware skills, gain more hands-on experience, and apply what I have learned in future activities and real-world IT situations.'
+        ]
+    ]],
     ['id'=>'application-letter','type'=>'application_letter','slug'=>'application-letter','title'=>'Application Letter','sort_order'=>0,'is_published'=>1,'data'=>[
         'title'=>'Application Letter',
         'slug'=>'application-letter',
