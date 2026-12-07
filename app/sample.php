@@ -86,6 +86,17 @@ return [
             'As a BSIT student, I believe this knowledge is important for my future career, especially in system development, networking, and cybersecurity. It taught me that developing a system is not only about making it functional but also ensuring that users\' information and data are protected. After completing this course, I am committed to improving my cybersecurity knowledge, practicing safe online habits, and applying security measures in the systems and projects I develop in the future.'
         ]
     ]],
+    ['id'=>'reflection-7','type'=>'reflection','slug'=>'digital-awareness','title'=>'Digital Awareness','sort_order'=>0,'is_published'=>1,'data'=>[
+        'title'=>'Digital Awareness',
+        'slug'=>'digital-awareness',
+        'date'=>'2026-10-31',
+        'course'=>'Bachelor of Science in Information Technology',
+        'instructor'=>'IT Department',
+        'paragraphs'=>[
+            'Taking the Digital Awareness course helped me understand the importance of having basic digital skills and using technology responsibly. I learned how to search for information effectively, create strong passwords, manage my digital identity, and recognize possible risks when using the internet. One new thing I discovered was how our digital activities can affect our online presence and how important it is to be careful with the information we share online.',
+            'As a BSIT student, I believe these learnings are important because technology is part of almost every aspect of the IT industry. Having proper digital skills will help me become more efficient in handling technical tasks, communicating online, and managing information. After completing this course, I am committed to continuously improving my digital skills, protecting my personal information, and using technology wisely and responsibly.'
+        ]
+    ]],
     ['id'=>'application-letter','type'=>'application_letter','slug'=>'application-letter','title'=>'Application Letter','sort_order'=>0,'is_published'=>1,'data'=>[
         'title'=>'Application Letter',
         'slug'=>'application-letter',
