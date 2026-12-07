@@ -64,6 +64,17 @@ return [
             'Overall, the seminar helped me understand that building an IT career is a continuous process. I may face challenges and may not immediately reach my desired career, but that does not mean I am failing. What matters is that I continue developing myself and preparing for future opportunities. With courage, experience, relevant skills, and certifications, I believe I can gradually build the career I want and become a more capable IT professional.'
         ]
     ]],
+    ['id'=>'reflection-5','type'=>'reflection','slug'=>'ai-power-user-launchpad','title'=>'AI Power User Launchpad','sort_order'=>0,'is_published'=>1,'data'=>[
+        'title'=>'AI Power User Launchpad',
+        'slug'=>'ai-power-user-launchpad',
+        'date'=>'2026-09-23',
+        'course'=>'Bachelor of Science in Information Technology',
+        'instructor'=>'IT Department',
+        'paragraphs'=>[
+            'Taking the AI Power User Launchpad course helped me understand how Artificial Intelligence can improve productivity, support decision-making, and solve real-world problems. My three biggest learnings were the importance of using AI effectively, identifying tasks where AI can be applied, and practicing responsible AI use. I also discovered how an AI idea can be developed into a pilot project by identifying a problem, evaluating its benefits, and testing its effectiveness before implementation.',
+            'As a BSIT student, I believe these learnings are valuable to my future career, especially in software development and other IT-related fields. AI can help me become more productive, improve my skills, and develop better solutions. After taking this course, I am committed to continuously learning about AI, exploring different AI tools, and using them responsibly without depending on them completely.'
+        ]
+    ]],
     ['id'=>'application-letter','type'=>'application_letter','slug'=>'application-letter','title'=>'Application Letter','sort_order'=>0,'is_published'=>1,'data'=>[
         'title'=>'Application Letter',
         'slug'=>'application-letter',
