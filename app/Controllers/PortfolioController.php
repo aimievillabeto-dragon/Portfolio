@@ -31,9 +31,9 @@ final class PortfolioController
                 : $this->handlePost();
         }
 
-        // Cache public guest requests
+        // Revalidate HTML responses so newly deployed certificates and reflections appear immediately
         if (!owner_logged_in() && ($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'GET') {
-            header('Cache-Control: public, max-age=180, stale-while-revalidate=86400');
+            header('Cache-Control: no-cache, must-revalidate');
         }
 
         View::render('portfolio', [
@@ -176,22 +176,7 @@ final class PortfolioController
             exit;
         }
         if ($action === 'restore_reflection') {
-            $existing = db()->query("SELECT id FROM content_documents WHERE type='reflection' LIMIT 1")->fetch();
-            if (!$existing) {
-                $samples = require dirname(__DIR__) . '/sample.php';
-                $reflection = null;
-                foreach ($samples as $sample) {
-                    if (($sample['type'] ?? '') === 'reflection') {
-                        $reflection = $sample;
-                        break;
-                    }
-                }
-                if ($reflection) {
-                    $json = json_encode($reflection['data'], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
-                    $statement = db()->prepare('INSERT INTO content_documents(type,slug,title,draft_data,published_data,is_published,sort_order,published_at) VALUES(?,?,?,?,?,1,?,NOW())');
-                    $statement->execute(['reflection', $reflection['slug'], $reflection['title'], $json, $json, $reflection['sort_order']]);
-                }
-            }
+            $this->content->syncSampleReflections();
             $this->redirect('admin');
         }
 
@@ -290,17 +275,8 @@ final class PortfolioController
     {
         db()->exec('CREATE TABLE IF NOT EXISTS document_uploads (id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY, content_id BIGINT UNSIGNED NOT NULL, kind VARCHAR(10) NOT NULL, filename VARCHAR(255) NOT NULL, mime_type VARCHAR(120) NOT NULL, file_data LONGBLOB NOT NULL, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP, INDEX document_content (content_id,kind)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4');
 
+        $this->content->syncSampleReflections();
         $samples = require dirname(__DIR__) . '/sample.php';
-        foreach ($samples as $sample) {
-            if (($sample['type'] ?? '') !== 'reflection') continue;
-            $check = db()->query("SELECT id FROM content_documents WHERE type='reflection' LIMIT 1")->fetch();
-            if (!$check) {
-                $json = json_encode($sample['data'], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
-                $insert = db()->prepare('INSERT INTO content_documents(type,slug,title,draft_data,published_data,is_published,sort_order,published_at) VALUES(?,?,?,?,?,1,?,NOW())');
-                $insert->execute(['reflection', $sample['slug'], $sample['title'], $json, $json, $sample['sort_order']]);
-            }
-            break;
-        }
 
         $this->migrateLegacyOwnerContent();
 
